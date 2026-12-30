@@ -20,7 +20,7 @@
 
 <a href="https://github.com/usad-labs/house-rental-system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rentals-dark.svg"><img src="assets/card-rentals.svg" width="32%" alt="5A Rentals: rental site and owner dashboard with Messenger reminders (Next.js, SQLite)"></picture></a>
 <a href="https://github.com/usad-labs/bluefrost-aircon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bluefrost-dark.svg"><img src="assets/card-bluefrost.svg" width="32%" alt="Bluefrost Aircon: landing page for an aircon repair shop, Lighthouse 100 (Astro, TypeScript)"></picture></a>
-<a href="https://2asb2.github.io/Banas_WebPortfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img src="assets/card-portfolio.svg" width="32%" alt="Portfolio: my personal site and older web work"></picture></a>
+<a href="https://angelica-banas.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg"><img src="assets/card-portfolio.svg" width="32%" alt="Portfolio: my personal site and older web work"></picture></a>
 
 <br><br>
 
